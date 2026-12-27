@@ -1,0 +1,932 @@
+
+[I] starting parser and data flow analysis...
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+[ ] preprocess()
+    iv=['iverilog', '-E', '-o', 'preprocess.output']
+[ ] initializing frame
+    condition=None (<class 'NoneType'>)
+[ ] initializing frame
+    condition=None (<class 'NoneType'>)
+[ ] BindVisitor.__init__()
+    moduleinfotable=<pyverilog.dataflow.visit.ModuleInfoTable object at 0x739892310cf8> (<class 'pyverilog.dataflow.visit.ModuleInfoTable'>)
+    top=soc (<class 'str'>)
+    frames=<pyverilog.dataflow.visit.FrameTable object at 0x7398917ade48> (<class 'pyverilog.dataflow.visit.FrameTable'>)
+[I] copyFrameInfo()
+    current=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] copyAllFrameInfo()
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7398917ad630> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7398917ad668> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7398917ad828> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7398917ad860> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7398917ad7b8> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7398917ad908> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x739892318ba8> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7398923401d0> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7398923402e8> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x739892340320> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x739892340278> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x739892340cf8> (<class 'pyverilog.vparser.ast.Output'>)
+[I] copyFrameInfo()
+    current=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7398917ad630> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 2 (at 15)
+[I] makeDFTree
+    IntConst: 0 (at 15)
+[ ] setTerm()
+    name=soc.master_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.master_arprot (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=15
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7398917ad668> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.attack_trigger (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.attack_trigger (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=16
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7398917ad828> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 2 (at 17)
+[I] makeDFTree
+    IntConst: 0 (at 17)
+[ ] setTerm()
+    name=soc.slave_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.slave_arprot (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=17
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7398917ad860> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.slave_arprot_b0 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.slave_arprot_b0 (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=18
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7398917ad7b8> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.slave_arprot_b1 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.slave_arprot_b1 (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=19
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7398917ad908> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.slave_arprot_b2 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.slave_arprot_b2 (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=20
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7398917ad2e8> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7398917ada20> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 22)
+      Identifier: slave_arprot_b0 (at 22)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a3240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7398917ada20> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Pointer:  (at 22)
+      Identifier: slave_arprot (at 22)
+      IntConst: 0 (at 22)
+[I] makeDFTree
+    Identifier: slave_arprot (at 22)
+[I] makeDFTree
+    IntConst: 0 (at 22)
+[ ] resolveBlockingAssign()
+    tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:22) MSB:(IntConst 0 at:22) LSB:(IntConst 0 at:22) at:22)
+[ ] resolveBlockingAssign()
+    tree=0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 0 at:22)
+[ ] resolveBlockingAssign()
+    tree=0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 0 at:22)
+[ ] resolveBlockingAssign()
+    tree=soc.slave_arprot (at:22) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.slave_arprot at:22)
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:22) MSB:(IntConst 0 at:22) LSB:(IntConst 0 at:22) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 0 at:22) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 0 at:22) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.slave_arprot at:22) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.slave_arprot_b0, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=22
+[ ] makeBind()
+    name=soc.slave_arprot_b0 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=22
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:22) MSB:(IntConst 0 at:22) LSB:(IntConst 0 at:22) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 0 at:22) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 0 at:22) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.slave_arprot at:22) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=22
+    makeBind(): tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    ret=(Bind dest:soc.slave_arprot_b0 tree:(Partselect Var:(Terminal soc.slave_arprot at:22) MSB:(IntConst 0 at:22) LSB:(IntConst 0 at:22) at:22))
+[ ] addBind()
+    name=soc.slave_arprot_b0
+    bind=(Bind dest:soc.slave_arprot_b0 tree:(Partselect Var:(Terminal soc.slave_arprot at:22) MSB:(IntConst 0 at:22) LSB:(IntConst 0 at:22) at:22))
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7398917ad438> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7398917adbe0> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 23)
+      Identifier: slave_arprot_b1 (at 23)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a3240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7398917adbe0> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Pointer:  (at 23)
+      Identifier: slave_arprot (at 23)
+      IntConst: 1 (at 23)
+[I] makeDFTree
+    Identifier: slave_arprot (at 23)
+[I] makeDFTree
+    IntConst: 1 (at 23)
+[ ] resolveBlockingAssign()
+    tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:23) MSB:(IntConst 1 at:23) LSB:(IntConst 1 at:23) at:23)
+[ ] resolveBlockingAssign()
+    tree=1 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 1 at:23)
+[ ] resolveBlockingAssign()
+    tree=1 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 1 at:23)
+[ ] resolveBlockingAssign()
+    tree=soc.slave_arprot (at:23) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.slave_arprot at:23)
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:23) MSB:(IntConst 1 at:23) LSB:(IntConst 1 at:23) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 1 at:23) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 1 at:23) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.slave_arprot at:23) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.slave_arprot_b1, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=23
+[ ] makeBind()
+    name=soc.slave_arprot_b1 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=23
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:23) MSB:(IntConst 1 at:23) LSB:(IntConst 1 at:23) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 1 at:23) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 1 at:23) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.slave_arprot at:23) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=23
+    makeBind(): tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    ret=(Bind dest:soc.slave_arprot_b1 tree:(Partselect Var:(Terminal soc.slave_arprot at:23) MSB:(IntConst 1 at:23) LSB:(IntConst 1 at:23) at:23))
+[ ] addBind()
+    name=soc.slave_arprot_b1
+    bind=(Bind dest:soc.slave_arprot_b1 tree:(Partselect Var:(Terminal soc.slave_arprot at:23) MSB:(IntConst 1 at:23) LSB:(IntConst 1 at:23) at:23))
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7398917adac8> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7398917add68> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 24)
+      Identifier: slave_arprot_b2 (at 24)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a3240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7398917add68> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Pointer:  (at 24)
+      Identifier: slave_arprot (at 24)
+      IntConst: 2 (at 24)
+[I] makeDFTree
+    Identifier: slave_arprot (at 24)
+[I] makeDFTree
+    IntConst: 2 (at 24)
+[ ] resolveBlockingAssign()
+    tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:24) MSB:(IntConst 2 at:24) LSB:(IntConst 2 at:24) at:24)
+[ ] resolveBlockingAssign()
+    tree=2 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 2 at:24)
+[ ] resolveBlockingAssign()
+    tree=2 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 2 at:24)
+[ ] resolveBlockingAssign()
+    tree=soc.slave_arprot (at:24) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.slave_arprot at:24)
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:24) MSB:(IntConst 2 at:24) LSB:(IntConst 2 at:24) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 2 at:24) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 2 at:24) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.slave_arprot at:24) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.slave_arprot_b2, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=24
+[ ] makeBind()
+    name=soc.slave_arprot_b2 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=24
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.slave_arprot at:24) MSB:(IntConst 2 at:24) LSB:(IntConst 2 at:24) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 2 at:24) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 2 at:24) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.slave_arprot at:24) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=24
+    makeBind(): tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    ret=(Bind dest:soc.slave_arprot_b2 tree:(Partselect Var:(Terminal soc.slave_arprot at:24) MSB:(IntConst 2 at:24) LSB:(IntConst 2 at:24) at:24))
+[ ] addBind()
+    name=soc.slave_arprot_b2
+    bind=(Bind dest:soc.slave_arprot_b2 tree:(Partselect Var:(Terminal soc.slave_arprot at:24) MSB:(IntConst 2 at:24) LSB:(IntConst 2 at:24) at:24))
+[I] copyFrameInfo()
+    current=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a35f8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=master_arprot (<class 'pyverilog.vparser.ast.Identifier'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: master_arprot (at 27)
+[ ] resolveBlockingAssign()
+    tree=soc.master_arprot (at:27) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.master_arprot at:27)
+[ ] reorder()
+    tree=(Terminal soc.master_arprot at:27) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_interconnect.master_arprot, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.master_arprot (at:27) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.u_interconnect.master_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.master_arprot (at:27) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.master_arprot at:27) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.master_arprot (at:27) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_interconnect.master_arprot tree:(Terminal soc.master_arprot at:27))
+[ ] addBind()
+    name=soc.u_interconnect.master_arprot
+    bind=(Bind dest:soc.u_interconnect.master_arprot tree:(Terminal soc.master_arprot at:27))
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a35f8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=attack_trigger (<class 'pyverilog.vparser.ast.Identifier'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: attack_trigger (at 28)
+[ ] resolveBlockingAssign()
+    tree=soc.attack_trigger (at:28) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.attack_trigger at:28)
+[ ] reorder()
+    tree=(Terminal soc.attack_trigger at:28) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_interconnect.attack_trigger, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.attack_trigger (at:28) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.u_interconnect.attack_trigger (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.attack_trigger (at:28) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.attack_trigger at:28) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.attack_trigger (at:28) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_interconnect.attack_trigger tree:(Terminal soc.attack_trigger at:28))
+[ ] addBind()
+    name=soc.u_interconnect.attack_trigger
+    bind=(Bind dest:soc.u_interconnect.attack_trigger tree:(Terminal soc.attack_trigger at:28))
+[I] getDst()
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a3240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=slave_arprot (<class 'str'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+[ ] resolveBlockingAssign()
+    tree=soc.u_interconnect.slave_arprot (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_interconnect.slave_arprot at:0)
+    [!] tree.lineno is 0
+[ ] reorder()
+    tree=(Terminal soc.u_interconnect.slave_arprot at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.slave_arprot, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_interconnect.slave_arprot (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.slave_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_interconnect.slave_arprot (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.u_interconnect.slave_arprot at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.u_interconnect.slave_arprot (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.slave_arprot tree:(Terminal soc.u_interconnect.slave_arprot at:0))
+[ ] addBind()
+    name=soc.slave_arprot
+    bind=(Bind dest:soc.slave_arprot tree:(Terminal soc.u_interconnect.slave_arprot at:0))
+[I] copyFrameInfo()
+    current=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x739892318ba8> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 2 (at 2)
+[I] makeDFTree
+    IntConst: 0 (at 2)
+[ ] setTerm()
+    name=soc.u_interconnect.master_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_interconnect.master_arprot (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=2
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7398923401d0> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.u_interconnect.attack_trigger (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_interconnect.attack_trigger (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=3
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7398923402e8> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 2 (at 4)
+[I] makeDFTree
+    IntConst: 0 (at 4)
+[ ] setTerm()
+    name=soc.u_interconnect.slave_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_interconnect.slave_arprot (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=4
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x739892340320> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.u_interconnect.slave_arprot_b0 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_interconnect.slave_arprot_b0 (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=5
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x739892340278> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.u_interconnect.slave_arprot_b1 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_interconnect.slave_arprot_b1 (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=6
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x739892340cf8> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.u_interconnect.slave_arprot_b2 (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_interconnect.slave_arprot_b2 (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=7
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7398923abfd0> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7398922eda58> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 9)
+      Pointer:  (at 9)
+        Identifier: slave_arprot (at 9)
+        IntConst: 2 (at 9)
+[I] getDst()
+[I] makeDFTree
+    IntConst: 2 (at 9)
+[ ] optimize()
+[ ] optimizeConstant()
+    tree=(IntConst 2 at:9) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] optimizeConstant()
+    tree=(EvalValue 'd2 at:0) (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+[ ] getCondlist()
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a35f8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7398922eda58> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Pointer:  (at 9)
+      Identifier: master_arprot (at 9)
+      IntConst: 2 (at 9)
+[I] makeDFTree
+    Identifier: master_arprot (at 9)
+[I] makeDFTree
+    IntConst: 2 (at 9)
+[ ] resolveBlockingAssign()
+    tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:9) MSB:(IntConst 2 at:9) LSB:(IntConst 2 at:9) at:9)
+[ ] resolveBlockingAssign()
+    tree=2 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 2 at:9)
+[ ] resolveBlockingAssign()
+    tree=2 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 2 at:9)
+[ ] resolveBlockingAssign()
+    tree=soc.u_interconnect.master_arprot (at:9) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_interconnect.master_arprot at:9)
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:9) MSB:(IntConst 2 at:9) LSB:(IntConst 2 at:9) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 2 at:9) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 2 at:9) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.u_interconnect.master_arprot at:9) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_interconnect.slave_arprot, 'd2, 'd2, None, None, None),) (<class 'tuple'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=9
+[ ] makeBind()
+    name=soc.u_interconnect.slave_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb='d2 (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+    lsb='d2 (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=9
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:9) MSB:(IntConst 2 at:9) LSB:(IntConst 2 at:9) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 2 at:9) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 2 at:9) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.u_interconnect.master_arprot at:9) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=9
+    makeBind(): tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    ret=(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd2 at:0) lsb:(EvalValue 'd2 at:0) tree:(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:9) MSB:(IntConst 2 at:9) LSB:(IntConst 2 at:9) at:9))
+[ ] addBind()
+    name=soc.u_interconnect.slave_arprot
+    bind=(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd2 at:0) lsb:(EvalValue 'd2 at:0) tree:(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:9) MSB:(IntConst 2 at:9) LSB:(IntConst 2 at:9) at:9))
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x739891ff8f60> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7398917ad1d0> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 10)
+      Pointer:  (at 10)
+        Identifier: slave_arprot (at 10)
+        IntConst: 1 (at 10)
+[I] getDst()
+[I] makeDFTree
+    IntConst: 1 (at 10)
+[ ] optimize()
+[ ] optimizeConstant()
+    tree=(IntConst 1 at:10) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] optimizeConstant()
+    tree=(EvalValue 'd1 at:0) (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+[ ] getCondlist()
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a35f8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7398917ad1d0> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    IntConst: 1'b0 (at 10)
+[ ] resolveBlockingAssign()
+    tree=1'b0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 1'b0 at:10)
+[ ] reorder()
+    tree=(IntConst 1'b0 at:10) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] setDataflow()
+    dst=((soc.u_interconnect.slave_arprot, 'd1, 'd1, None, None, None),) (<class 'tuple'>)
+    raw_tree=1'b0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=10
+[ ] makeBind()
+    name=soc.u_interconnect.slave_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb='d1 (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+    lsb='d1 (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=1'b0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=10
+[ ] reorder()
+    tree=(IntConst 1'b0 at:10) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    makeBind(): lineno=10
+    makeBind(): tree=1'b0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    ret=(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd1 at:0) lsb:(EvalValue 'd1 at:0) tree:(IntConst 1'b0 at:10))
+[ ] addBind()
+    name=soc.u_interconnect.slave_arprot
+    bind=(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd1 at:0) lsb:(EvalValue 'd1 at:0) tree:(IntConst 1'b0 at:10))
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x739892340128> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7398917ad3c8> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 11)
+      Pointer:  (at 11)
+        Identifier: slave_arprot (at 11)
+        IntConst: 0 (at 11)
+[I] getDst()
+[I] makeDFTree
+    IntConst: 0 (at 11)
+[ ] optimize()
+[ ] optimizeConstant()
+    tree=(IntConst 0 at:11) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] optimizeConstant()
+    tree=(EvalValue 'd0 at:0) (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+[ ] getCondlist()
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7398917a35f8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7398917ad3c8> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Pointer:  (at 11)
+      Identifier: master_arprot (at 11)
+      IntConst: 0 (at 11)
+[I] makeDFTree
+    Identifier: master_arprot (at 11)
+[I] makeDFTree
+    IntConst: 0 (at 11)
+[ ] resolveBlockingAssign()
+    tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:11) MSB:(IntConst 0 at:11) LSB:(IntConst 0 at:11) at:11)
+[ ] resolveBlockingAssign()
+    tree=0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 0 at:11)
+[ ] resolveBlockingAssign()
+    tree=0 (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 0 at:11)
+[ ] resolveBlockingAssign()
+    tree=soc.u_interconnect.master_arprot (at:11) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_interconnect (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_interconnect.master_arprot at:11)
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:11) MSB:(IntConst 0 at:11) LSB:(IntConst 0 at:11) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 0 at:11) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 0 at:11) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.u_interconnect.master_arprot at:11) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_interconnect.slave_arprot, 'd0, 'd0, None, None, None),) (<class 'tuple'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=11
+[ ] makeBind()
+    name=soc.u_interconnect.slave_arprot (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb='d0 (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+    lsb='d0 (<class 'pyverilog.dataflow.dataflow.DFEvalValue'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=11
+[ ] reorder()
+    tree=(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:11) MSB:(IntConst 0 at:11) LSB:(IntConst 0 at:11) at:0) (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+[ ] reorder()
+    tree=(IntConst 0 at:11) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(IntConst 0 at:11) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] reorder()
+    tree=(Terminal soc.u_interconnect.master_arprot at:11) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=11
+    makeBind(): tree=PartSelect (<class 'pyverilog.dataflow.dataflow.DFPartselect'>)
+    ret=(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd0 at:0) lsb:(EvalValue 'd0 at:0) tree:(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:11) MSB:(IntConst 0 at:11) LSB:(IntConst 0 at:11) at:11))
+[ ] addBind()
+    name=soc.u_interconnect.slave_arprot
+    bind=(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd0 at:0) lsb:(EvalValue 'd0 at:0) tree:(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:11) MSB:(IntConst 0 at:11) LSB:(IntConst 0 at:11) at:11))
+[ ] preprocess()
+    iv=['iverilog', '-E', '-o', 'preprocess.output']
+[*] examining parameter soc.master_arprot: soc.master_arprot
+[*] examining parameter soc.attack_trigger: soc.attack_trigger
+[*] examining parameter soc.slave_arprot: soc.slave_arprot
+[*] examining parameter soc.slave_arprot_b0: soc.slave_arprot_b0
+[*] examining parameter soc.slave_arprot_b1: soc.slave_arprot_b1
+[*] examining parameter soc.slave_arprot_b2: soc.slave_arprot_b2
+[*] examining parameter soc.u_interconnect.master_arprot: soc.u_interconnect.master_arprot
+[*] examining parameter soc.u_interconnect.attack_trigger: soc.u_interconnect.attack_trigger
+[*] examining parameter soc.u_interconnect.slave_arprot: soc.u_interconnect.slave_arprot
+[*] examining parameter soc.u_interconnect.slave_arprot_b0: soc.u_interconnect.slave_arprot_b0
+[*] examining parameter soc.u_interconnect.slave_arprot_b1: soc.u_interconnect.slave_arprot_b1
+[*] examining parameter soc.u_interconnect.slave_arprot_b2: soc.u_interconnect.slave_arprot_b2
+[ ] finished expanding constants: {}
+[*] parsing bind(1) soc.slave_arprot_b0 <-- ['(Bind dest:soc.slave_arprot_b0 tree:(Partselect Var:(Terminal soc.slave_arprot at:22) MSB:(IntConst 0 at:22) LSB:(IntConst 0 at:22) at:22))']
+[I] parse_dfpartselect(soc.slave_arprot_b0, tmp_number=0): (Partselect Var:(Terminal soc.slave_arprot at:22) MSB:(IntConst 0 at:22) LSB:(IntConst 0 at:22) at:22)
+[I] parse_dfterminal(dfpartselect_var_0, tmp_number=3): (Terminal soc.slave_arprot at:22) soc.slave_arprot
+[I] find_signal_in_terminals(): soc.slave_arprot
+[ ] signal soc.slave_arprot found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 2 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 2 at:17)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:17)
+[ ] dfpartselect_var_0 <-- <signal_handler dfpartselect_var_0[3] ASSIGN ['soc.slave_arprot'] type:DFTerminal alias:soc.slave_arprot 
+[ ] dfpartselect_lsb_1 <-- <signal_handler dfpartselect_lsb_1[32] ASSIGN_CONST None type:DFIntConst alias:0 
+[ ] dfpartselect_msb_2 <-- <signal_handler dfpartselect_msb_2[32] ASSIGN_CONST None type:DFIntConst alias:0 
+[ ] soc.slave_arprot_b0 <-- <signal_handler soc.slave_arprot_b0[0] DECATENATE ['dfpartselect_var_0', 'dfpartselect_lsb_1', 'dfpartselect_msb_2'] type:DFPartselect alias:dfpartselect_var_0 
+[*] parsing bind(1) soc.slave_arprot_b1 <-- ['(Bind dest:soc.slave_arprot_b1 tree:(Partselect Var:(Terminal soc.slave_arprot at:23) MSB:(IntConst 1 at:23) LSB:(IntConst 1 at:23) at:23))']
+[I] parse_dfpartselect(soc.slave_arprot_b1, tmp_number=3): (Partselect Var:(Terminal soc.slave_arprot at:23) MSB:(IntConst 1 at:23) LSB:(IntConst 1 at:23) at:23)
+[I] parse_dfterminal(dfpartselect_var_3, tmp_number=6): (Terminal soc.slave_arprot at:23) soc.slave_arprot
+[I] find_signal_in_terminals(): soc.slave_arprot
+[ ] signal soc.slave_arprot found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 2 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 2 at:17)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:17)
+[ ] dfpartselect_var_3 <-- <signal_handler dfpartselect_var_3[3] ASSIGN ['soc.slave_arprot'] type:DFTerminal alias:soc.slave_arprot 
+[ ] dfpartselect_lsb_4 <-- <signal_handler dfpartselect_lsb_4[32] ASSIGN_CONST None type:DFIntConst alias:1 
+[ ] dfpartselect_msb_5 <-- <signal_handler dfpartselect_msb_5[32] ASSIGN_CONST None type:DFIntConst alias:1 
+[ ] soc.slave_arprot_b1 <-- <signal_handler soc.slave_arprot_b1[0] DECATENATE ['dfpartselect_var_3', 'dfpartselect_lsb_4', 'dfpartselect_msb_5'] type:DFPartselect alias:dfpartselect_var_3 
+[*] parsing bind(1) soc.slave_arprot_b2 <-- ['(Bind dest:soc.slave_arprot_b2 tree:(Partselect Var:(Terminal soc.slave_arprot at:24) MSB:(IntConst 2 at:24) LSB:(IntConst 2 at:24) at:24))']
+[I] parse_dfpartselect(soc.slave_arprot_b2, tmp_number=6): (Partselect Var:(Terminal soc.slave_arprot at:24) MSB:(IntConst 2 at:24) LSB:(IntConst 2 at:24) at:24)
+[I] parse_dfterminal(dfpartselect_var_6, tmp_number=9): (Terminal soc.slave_arprot at:24) soc.slave_arprot
+[I] find_signal_in_terminals(): soc.slave_arprot
+[ ] signal soc.slave_arprot found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 2 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 2 at:17)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:17)
+[ ] dfpartselect_var_6 <-- <signal_handler dfpartselect_var_6[3] ASSIGN ['soc.slave_arprot'] type:DFTerminal alias:soc.slave_arprot 
+[ ] dfpartselect_lsb_7 <-- <signal_handler dfpartselect_lsb_7[32] ASSIGN_CONST None type:DFIntConst alias:2 
+[ ] dfpartselect_msb_8 <-- <signal_handler dfpartselect_msb_8[32] ASSIGN_CONST None type:DFIntConst alias:2 
+[ ] soc.slave_arprot_b2 <-- <signal_handler soc.slave_arprot_b2[0] DECATENATE ['dfpartselect_var_6', 'dfpartselect_lsb_7', 'dfpartselect_msb_8'] type:DFPartselect alias:dfpartselect_var_6 
+[*] parsing bind(1) soc.u_interconnect.master_arprot <-- ['(Bind dest:soc.u_interconnect.master_arprot tree:(Terminal soc.master_arprot at:27))']
+[I] parse_dfterminal(soc.u_interconnect.master_arprot, tmp_number=9): (Terminal soc.master_arprot at:27) soc.master_arprot
+[I] find_signal_in_terminals(): soc.master_arprot
+[ ] signal soc.master_arprot found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 2 at:15) {}
+[ ] parse_dfintconst_value() (IntConst 2 at:15)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:15) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:15)
+[ ] soc.u_interconnect.master_arprot <-- <signal_handler soc.u_interconnect.master_arprot[3] ASSIGN ['soc.master_arprot'] type:DFTerminal alias:soc.master_arprot 
+[*] parsing bind(1) soc.u_interconnect.attack_trigger <-- ['(Bind dest:soc.u_interconnect.attack_trigger tree:(Terminal soc.attack_trigger at:28))']
+[I] parse_dfterminal(soc.u_interconnect.attack_trigger, tmp_number=9): (Terminal soc.attack_trigger at:28) soc.attack_trigger
+[I] find_signal_in_terminals(): soc.attack_trigger
+[ ] signal soc.attack_trigger found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[ ] soc.u_interconnect.attack_trigger <-- <signal_handler soc.u_interconnect.attack_trigger[1] ASSIGN ['soc.attack_trigger'] type:DFTerminal alias:soc.attack_trigger 
+[*] parsing bind(1) soc.slave_arprot <-- ['(Bind dest:soc.slave_arprot tree:(Terminal soc.u_interconnect.slave_arprot at:0))']
+[I] parse_dfterminal(soc.slave_arprot, tmp_number=9): (Terminal soc.u_interconnect.slave_arprot at:0) soc.u_interconnect.slave_arprot
+[I] find_signal_in_terminals(): soc.u_interconnect.slave_arprot
+[ ] signal soc.u_interconnect.slave_arprot found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 2 at:4) {}
+[ ] parse_dfintconst_value() (IntConst 2 at:4)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:4) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:4)
+[ ] soc.slave_arprot <-- <signal_handler soc.slave_arprot[3] ASSIGN ['soc.u_interconnect.slave_arprot'] type:DFTerminal alias:soc.u_interconnect.slave_arprot 
+[*] parsing bind(3) soc.u_interconnect.slave_arprot <-- ["(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd2 at:0) lsb:(EvalValue 'd2 at:0) tree:(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:9) MSB:(IntConst 2 at:9) LSB:(IntConst 2 at:9) at:9))", "(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd1 at:0) lsb:(EvalValue 'd1 at:0) tree:(IntConst 1'b0 at:10))", "(Bind dest:soc.u_interconnect.slave_arprot msb:(EvalValue 'd0 at:0) lsb:(EvalValue 'd0 at:0) tree:(Partselect Var:(Terminal soc.u_interconnect.master_arprot at:11) MSB:(IntConst 0 at:11) LSB:(IntConst 0 at:11) at:11))"]
+[I] Multiple bind values found, breaking
+[ ] Assignments to msb,lsb pairs found, breaking
+[I] parse_dfpartselect(soc.u_interconnect.slave_arprot_tmp_9, tmp_number=12): (Partselect Var:(Terminal soc.u_interconnect.master_arprot at:9) MSB:(IntConst 2 at:9) LSB:(IntConst 2 at:9) at:9)
+[I] parse_dfterminal(dfpartselect_var_12, tmp_number=15): (Terminal soc.u_interconnect.master_arprot at:9) soc.u_interconnect.master_arprot
+[I] find_signal_in_terminals(): soc.u_interconnect.master_arprot
+[ ] signal soc.u_interconnect.master_arprot found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 2 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 2 at:2)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:2)
+[I] parse_dfpartselect(soc.u_interconnect.slave_arprot_tmp_11, tmp_number=15): (Partselect Var:(Terminal soc.u_interconnect.master_arprot at:11) MSB:(IntConst 0 at:11) LSB:(IntConst 0 at:11) at:11)
+[I] parse_dfterminal(dfpartselect_var_15, tmp_number=18): (Terminal soc.u_interconnect.master_arprot at:11) soc.u_interconnect.master_arprot
+[I] find_signal_in_terminals(): soc.u_interconnect.master_arprot
+[ ] signal soc.u_interconnect.master_arprot found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 2 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 2 at:2)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:2)
+[ ] dfpartselect_var_12 <-- <signal_handler dfpartselect_var_12[3] ASSIGN ['soc.u_interconnect.master_arprot'] type:DFTerminal alias:soc.u_interconnect.master_arprot 
+[ ] dfpartselect_lsb_13 <-- <signal_handler dfpartselect_lsb_13[32] ASSIGN_CONST None type:DFIntConst alias:2 
+[ ] dfpartselect_msb_14 <-- <signal_handler dfpartselect_msb_14[32] ASSIGN_CONST None type:DFIntConst alias:2 
+[ ] soc.u_interconnect.slave_arprot_tmp_9 <-- <signal_handler soc.u_interconnect.slave_arprot_tmp_9[0] DECATENATE ['dfpartselect_var_12', 'dfpartselect_lsb_13', 'dfpartselect_msb_14'] type:DFPartselect alias:dfpartselect_var_12 
+[ ] soc.u_interconnect.slave_arprot_tmp_10 <-- <signal_handler soc.u_interconnect.slave_arprot_tmp_10[1] ASSIGN_CONST None type:DFIntConst alias:1'b0 
+[ ] dfpartselect_var_15 <-- <signal_handler dfpartselect_var_15[3] ASSIGN ['soc.u_interconnect.master_arprot'] type:DFTerminal alias:soc.u_interconnect.master_arprot 
+[ ] dfpartselect_lsb_16 <-- <signal_handler dfpartselect_lsb_16[32] ASSIGN_CONST None type:DFIntConst alias:0 
+[ ] dfpartselect_msb_17 <-- <signal_handler dfpartselect_msb_17[32] ASSIGN_CONST None type:DFIntConst alias:0 
+[ ] soc.u_interconnect.slave_arprot_tmp_11 <-- <signal_handler soc.u_interconnect.slave_arprot_tmp_11[0] DECATENATE ['dfpartselect_var_15', 'dfpartselect_lsb_16', 'dfpartselect_msb_17'] type:DFPartselect alias:dfpartselect_var_15 
+[ ] soc.u_interconnect.slave_arprot <-- <signal_handler soc.u_interconnect.slave_arprot[0] CONCATENATE ['soc.u_interconnect.slave_arprot_tmp_9', 'soc.u_interconnect.slave_arprot_tmp_10', 'soc.u_interconnect.slave_arprot_tmp_11'] type:None alias:None 
+[I] propagating taint from soc.master_arprot...
+[ ] found path to soc.slave_arprot_b1 from soc.master_arprot
+[I] finding shortest weight path to soc.slave_arprot_b1...
+[I] dijkstra()
+[*] examining signal soc.master_arprot
+[ ] looking into child soc.u_interconnect.master_arprot
+[*] examining signal soc.u_interconnect.master_arprot
+[ ] looking into child dfpartselect_var_12
+[ ] looking into child dfpartselect_var_15
+[*] examining signal dfpartselect_var_12
+[ ] looking into child soc.u_interconnect.slave_arprot_tmp_9
+[*] examining signal dfpartselect_var_15
+[ ] looking into child soc.u_interconnect.slave_arprot_tmp_11
+[*] examining signal soc.u_interconnect.slave_arprot_tmp_11
+[ ] looking into child soc.u_interconnect.slave_arprot
+[*] examining signal soc.u_interconnect.slave_arprot_tmp_9
+[ ] looking into child soc.u_interconnect.slave_arprot
+[*] examining signal soc.u_interconnect.slave_arprot
+[ ] looking into child soc.slave_arprot
+[*] examining signal soc.slave_arprot
+[ ] looking into child dfpartselect_var_0
+[ ] looking into child dfpartselect_var_3
+[ ] looking into child dfpartselect_var_6
+[*] examining signal dfpartselect_var_0
+[ ] looking into child soc.slave_arprot_b0
+[*] examining signal dfpartselect_var_3
+[ ] looking into child soc.slave_arprot_b1
+[*] examining signal dfpartselect_var_6
+[ ] looking into child soc.slave_arprot_b2
+[ ] found minimum path to soc.slave_arprot_b1, cost: 7
+[I] dumping path...
+weight,distance,signal
+1,inf,soc.master_arprot ->
+1,1,soc.u_interconnect.master_arprot ->
+1,2,dfpartselect_var_15 ->
+1,3,soc.u_interconnect.slave_arprot_tmp_11 ->
+1,4,soc.u_interconnect.slave_arprot ->
+1,5,soc.slave_arprot ->
+1,6,dfpartselect_var_3 ->
+1,7,soc.slave_arprot_b1
+[ ] end path dump

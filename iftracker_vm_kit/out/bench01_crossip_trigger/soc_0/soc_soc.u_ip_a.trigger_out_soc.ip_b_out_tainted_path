@@ -1,0 +1,7 @@
+weight,distance,signal
+1,inf,soc.u_ip_a.trigger_out ->
+1,1,soc.ip_a_trigger ->
+1,2,soc.u_ip_b.trigger_in ->
+1,3,cond_node_0 ->
+1,4,soc.u_ip_b.out_data ->
+1,5,soc.ip_b_out

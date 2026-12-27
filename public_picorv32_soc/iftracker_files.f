@@ -1,0 +1,9 @@
+src/top.v
+src/picorv32.v
+src/axi_lite_interconnect.v
+src/axi_decoder.v
+src/rom.v
+src/sram.v
+src/uart_axi.v
+src/uart_tx.v
+src/uart_rx.v

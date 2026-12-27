@@ -1,0 +1,1002 @@
+
+[I] starting parser and data flow analysis...
+Generating LALR tables
+WARNING: 183 shift/reduce conflicts
+[ ] preprocess()
+    iv=['iverilog', '-E', '-o', 'preprocess.output']
+[ ] initializing frame
+    condition=None (<class 'NoneType'>)
+[ ] initializing frame
+    condition=None (<class 'NoneType'>)
+[ ] initializing frame
+    condition=None (<class 'NoneType'>)
+[ ] BindVisitor.__init__()
+    moduleinfotable=<pyverilog.dataflow.visit.ModuleInfoTable object at 0x7e4aeb550c88> (<class 'pyverilog.dataflow.visit.ModuleInfoTable'>)
+    top=soc (<class 'str'>)
+    frames=<pyverilog.dataflow.visit.FrameTable object at 0x7e4aea9ed390> (<class 'pyverilog.dataflow.visit.FrameTable'>)
+[I] copyFrameInfo()
+    current=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] copyAllFrameInfo()
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7e4aea9edb70> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7e4aea9edba8> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7e4aea9edda0> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Wire object at 0x7e4aea9ede80> (<class 'pyverilog.vparser.ast.Wire'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Wire object at 0x7e4aea9e9048> (<class 'pyverilog.vparser.ast.Wire'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Wire object at 0x7e4aea9e9160> (<class 'pyverilog.vparser.ast.Wire'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7e4aebd02898> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7e4aeb580128> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7e4aeb580278> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7e4aeb580208> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7e4aeb580c50> (<class 'pyverilog.vparser.ast.Output'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7e4aea9ed518> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7e4aea9ed6d8> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Input object at 0x7e4aea9ed710> (<class 'pyverilog.vparser.ast.Input'>)
+[ ] copyAllFrameInfo(): [2] processing
+      definition=<pyverilog.vparser.ast.Output object at 0x7e4aea9ed898> (<class 'pyverilog.vparser.ast.Output'>)
+[I] copyFrameInfo()
+    current=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7e4aea9edb70> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 23)
+[I] makeDFTree
+    IntConst: 0 (at 23)
+[ ] setTerm()
+    name=soc.cpu_wdata (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.cpu_wdata (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=23
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7e4aea9edba8> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.trigger_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.trigger_in (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=24
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7e4aea9edda0> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 25)
+[I] makeDFTree
+    IntConst: 0 (at 25)
+[ ] setTerm()
+    name=soc.ip_b_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.ip_b_out (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=25
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Wire object at 0x7e4aea9ede80> (<class 'pyverilog.vparser.ast.Wire'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 27)
+[I] makeDFTree
+    IntConst: 0 (at 27)
+[ ] setTerm()
+    name=soc.normal_data (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.normal_data (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=27
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Wire object at 0x7e4aea9e9048> (<class 'pyverilog.vparser.ast.Wire'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 28)
+[I] makeDFTree
+    IntConst: 0 (at 28)
+[ ] setTerm()
+    name=soc.secret_data (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.secret_data (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=28
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Wire object at 0x7e4aea9e9160> (<class 'pyverilog.vparser.ast.Wire'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.trigger_signal (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.trigger_signal (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=29
+[I] copyFrameInfo()
+    current=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9eb8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=cpu_wdata (<class 'pyverilog.vparser.ast.Identifier'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: cpu_wdata (at 32)
+[ ] resolveBlockingAssign()
+    tree=soc.cpu_wdata (at:32) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.cpu_wdata at:32)
+[ ] reorder()
+    tree=(Terminal soc.cpu_wdata at:32) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_a.cpu_wdata, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.cpu_wdata (at:32) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.u_ip_a.cpu_wdata (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.cpu_wdata (at:32) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.cpu_wdata at:32) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.cpu_wdata (at:32) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_a.cpu_wdata tree:(Terminal soc.cpu_wdata at:32))
+[ ] addBind()
+    name=soc.u_ip_a.cpu_wdata
+    bind=(Bind dest:soc.u_ip_a.cpu_wdata tree:(Terminal soc.cpu_wdata at:32))
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9eb8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=trigger_in (<class 'pyverilog.vparser.ast.Identifier'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: trigger_in (at 33)
+[ ] resolveBlockingAssign()
+    tree=soc.trigger_in (at:33) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.trigger_in at:33)
+[ ] reorder()
+    tree=(Terminal soc.trigger_in at:33) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_a.trigger_in, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.trigger_in (at:33) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.u_ip_a.trigger_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.trigger_in (at:33) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.trigger_in at:33) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.trigger_in (at:33) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_a.trigger_in tree:(Terminal soc.trigger_in at:33))
+[ ] addBind()
+    name=soc.u_ip_a.trigger_in
+    bind=(Bind dest:soc.u_ip_a.trigger_in tree:(Terminal soc.trigger_in at:33))
+[I] getDst()
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9b00> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=normal_out (<class 'str'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_a.normal_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_a.normal_out at:0)
+    [!] tree.lineno is 0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.normal_out at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.normal_data, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_ip_a.normal_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.normal_data (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_ip_a.normal_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.normal_out at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.u_ip_a.normal_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.normal_data tree:(Terminal soc.u_ip_a.normal_out at:0))
+[ ] addBind()
+    name=soc.normal_data
+    bind=(Bind dest:soc.normal_data tree:(Terminal soc.u_ip_a.normal_out at:0))
+[I] getDst()
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9b00> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=secret_out (<class 'str'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_a.secret_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_a.secret_out at:0)
+    [!] tree.lineno is 0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.secret_out at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.secret_data, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_ip_a.secret_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.secret_data (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_ip_a.secret_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.secret_out at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.u_ip_a.secret_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.secret_data tree:(Terminal soc.u_ip_a.secret_out at:0))
+[ ] addBind()
+    name=soc.secret_data
+    bind=(Bind dest:soc.secret_data tree:(Terminal soc.u_ip_a.secret_out at:0))
+[I] getDst()
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9b00> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=trigger_out (<class 'str'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_a.trigger_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_a.trigger_out at:0)
+    [!] tree.lineno is 0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.trigger_out at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.trigger_signal, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_ip_a.trigger_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.trigger_signal (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_ip_a.trigger_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.trigger_out at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.u_ip_a.trigger_out (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.trigger_signal tree:(Terminal soc.u_ip_a.trigger_out at:0))
+[ ] addBind()
+    name=soc.trigger_signal
+    bind=(Bind dest:soc.trigger_signal tree:(Terminal soc.u_ip_a.trigger_out at:0))
+[I] copyFrameInfo()
+    current=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7e4aebd02898> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 2)
+[I] makeDFTree
+    IntConst: 0 (at 2)
+[ ] setTerm()
+    name=soc.u_ip_a.cpu_wdata (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_a.cpu_wdata (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=2
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7e4aeb580128> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.u_ip_a.trigger_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_a.trigger_in (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=3
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7e4aeb580278> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 4)
+[I] makeDFTree
+    IntConst: 0 (at 4)
+[ ] setTerm()
+    name=soc.u_ip_a.normal_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_a.normal_out (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=4
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7e4aeb580208> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 5)
+[I] makeDFTree
+    IntConst: 0 (at 5)
+[ ] setTerm()
+    name=soc.u_ip_a.secret_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_a.secret_out (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=5
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7e4aeb580c50> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.u_ip_a.trigger_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_a.trigger_out (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=6
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7e4aeb478f98> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7e4aeb478f28> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 8)
+      Identifier: normal_out (at 8)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9eb8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7e4aeb478f28> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: cpu_wdata (at 8)
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_a.cpu_wdata (at:8) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_a.cpu_wdata at:8)
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.cpu_wdata at:8) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_a.normal_out, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_ip_a.cpu_wdata (at:8) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=8
+[ ] makeBind()
+    name=soc.u_ip_a.normal_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_ip_a.cpu_wdata (at:8) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=8
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.cpu_wdata at:8) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=8
+    makeBind(): tree=soc.u_ip_a.cpu_wdata (at:8) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_a.normal_out tree:(Terminal soc.u_ip_a.cpu_wdata at:8))
+[ ] addBind()
+    name=soc.u_ip_a.normal_out
+    bind=(Bind dest:soc.u_ip_a.normal_out tree:(Terminal soc.u_ip_a.cpu_wdata at:8))
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7e4aeb478fd0> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7e4aea9ed160> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 9)
+      Identifier: secret_out (at 9)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9eb8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7e4aea9ed160> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Xor:  (at 9)
+      Identifier: cpu_wdata (at 9)
+      IntConst: 32'h13579bdf (at 9)
+[I] makeDFTree
+    Identifier: cpu_wdata (at 9)
+[I] makeDFTree
+    IntConst: 32'h13579bdf (at 9)
+[ ] resolveBlockingAssign()
+    tree=Xor (<class 'pyverilog.dataflow.dataflow.DFOperator'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Operator Xor Next:(Terminal soc.u_ip_a.cpu_wdata at:9),(IntConst 32'h13579bdf at:9) at:9)
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_a.cpu_wdata (at:9) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_a.cpu_wdata at:9)
+[ ] resolveBlockingAssign()
+    tree=32'h13579bdf (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(IntConst 32'h13579bdf at:9)
+[ ] reorder()
+    tree=(Operator Xor Next:(Terminal soc.u_ip_a.cpu_wdata at:9),(IntConst 32'h13579bdf at:9) at:9) (<class 'pyverilog.dataflow.dataflow.DFOperator'>)
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.cpu_wdata at:9) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] reorder()
+    tree=(IntConst 32'h13579bdf at:9) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_a.secret_out, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=Xor (<class 'pyverilog.dataflow.dataflow.DFOperator'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=9
+[ ] makeBind()
+    name=soc.u_ip_a.secret_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=Xor (<class 'pyverilog.dataflow.dataflow.DFOperator'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=9
+[ ] reorder()
+    tree=(Operator Xor Next:(Terminal soc.u_ip_a.cpu_wdata at:9),(IntConst 32'h13579bdf at:9) at:0) (<class 'pyverilog.dataflow.dataflow.DFOperator'>)
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.cpu_wdata at:9) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] reorder()
+    tree=(IntConst 32'h13579bdf at:9) (<class 'pyverilog.dataflow.dataflow.DFIntConst'>)
+    makeBind(): lineno=9
+    makeBind(): tree=Xor (<class 'pyverilog.dataflow.dataflow.DFOperator'>)
+    ret=(Bind dest:soc.u_ip_a.secret_out tree:(Operator Xor Next:(Terminal soc.u_ip_a.cpu_wdata at:9),(IntConst 32'h13579bdf at:9) at:9))
+[ ] addBind()
+    name=soc.u_ip_a.secret_out
+    bind=(Bind dest:soc.u_ip_a.secret_out tree:(Operator Xor Next:(Terminal soc.u_ip_a.cpu_wdata at:9),(IntConst 32'h13579bdf at:9) at:9))
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7e4aea9ed128> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7e4aea9ed080> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 10)
+      Identifier: trigger_out (at 10)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9eb8> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7e4aea9ed080> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: trigger_in (at 10)
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_a.trigger_in (at:10) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_a (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_a.trigger_in at:10)
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.trigger_in at:10) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_a.trigger_out, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_ip_a.trigger_in (at:10) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=10
+[ ] makeBind()
+    name=soc.u_ip_a.trigger_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_ip_a.trigger_in (at:10) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=10
+[ ] reorder()
+    tree=(Terminal soc.u_ip_a.trigger_in at:10) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=10
+    makeBind(): tree=soc.u_ip_a.trigger_in (at:10) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_a.trigger_out tree:(Terminal soc.u_ip_a.trigger_in at:10))
+[ ] addBind()
+    name=soc.u_ip_a.trigger_out
+    bind=(Bind dest:soc.u_ip_a.trigger_out tree:(Terminal soc.u_ip_a.trigger_in at:10))
+[I] copyFrameInfo()
+    current=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea982240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=normal_data (<class 'pyverilog.vparser.ast.Identifier'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: normal_data (at 40)
+[ ] resolveBlockingAssign()
+    tree=soc.normal_data (at:40) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.normal_data at:40)
+[ ] reorder()
+    tree=(Terminal soc.normal_data at:40) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_b.normal_in, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.normal_data (at:40) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.u_ip_b.normal_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.normal_data (at:40) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.normal_data at:40) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.normal_data (at:40) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_b.normal_in tree:(Terminal soc.normal_data at:40))
+[ ] addBind()
+    name=soc.u_ip_b.normal_in
+    bind=(Bind dest:soc.u_ip_b.normal_in tree:(Terminal soc.normal_data at:40))
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea982240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=secret_data (<class 'pyverilog.vparser.ast.Identifier'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: secret_data (at 41)
+[ ] resolveBlockingAssign()
+    tree=soc.secret_data (at:41) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.secret_data at:41)
+[ ] reorder()
+    tree=(Terminal soc.secret_data at:41) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_b.secret_in, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.secret_data (at:41) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.u_ip_b.secret_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.secret_data (at:41) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.secret_data at:41) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.secret_data (at:41) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_b.secret_in tree:(Terminal soc.secret_data at:41))
+[ ] addBind()
+    name=soc.u_ip_b.secret_in
+    bind=(Bind dest:soc.u_ip_b.secret_in tree:(Terminal soc.secret_data at:41))
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea982240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=trigger_signal (<class 'pyverilog.vparser.ast.Identifier'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: trigger_signal (at 42)
+[ ] resolveBlockingAssign()
+    tree=soc.trigger_signal (at:42) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.trigger_signal at:42)
+[ ] reorder()
+    tree=(Terminal soc.trigger_signal at:42) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_b.trigger_in, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.trigger_signal (at:42) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.u_ip_b.trigger_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.trigger_signal (at:42) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.trigger_signal at:42) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.trigger_signal (at:42) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_b.trigger_in tree:(Terminal soc.trigger_signal at:42))
+[ ] addBind()
+    name=soc.u_ip_b.trigger_in
+    bind=(Bind dest:soc.u_ip_b.trigger_in tree:(Terminal soc.trigger_signal at:42))
+[I] getDst()
+[I] getDst()
+[ ] getCondlist()
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea9e9b00> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=out_data (<class 'str'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_b.out_data (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_b.out_data at:0)
+    [!] tree.lineno is 0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_b.out_data at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.ip_b_out, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_ip_b.out_data (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=0
+[ ] makeBind()
+    name=soc.ip_b_out (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_ip_b.out_data (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=None (<class 'NoneType'>)
+    lineno=0
+[ ] reorder()
+    tree=(Terminal soc.u_ip_b.out_data at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): no lineno information
+    makeBind(): tree=soc.u_ip_b.out_data (at:0) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.ip_b_out tree:(Terminal soc.u_ip_b.out_data at:0))
+[ ] addBind()
+    name=soc.ip_b_out
+    bind=(Bind dest:soc.ip_b_out tree:(Terminal soc.u_ip_b.out_data at:0))
+[I] copyFrameInfo()
+    current=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7e4aea9ed518> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 14)
+[I] makeDFTree
+    IntConst: 0 (at 14)
+[ ] setTerm()
+    name=soc.u_ip_b.normal_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_b.normal_in (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=14
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7e4aea9ed6d8> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 15)
+[I] makeDFTree
+    IntConst: 0 (at 15)
+[ ] setTerm()
+    name=soc.u_ip_b.secret_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_b.secret_in (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=15
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Input object at 0x7e4aea9ed710> (<class 'pyverilog.vparser.ast.Input'>)
+    rscope=None (<class 'NoneType'>)
+[ ] setTerm()
+    name=soc.u_ip_b.trigger_in (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_b.trigger_in (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=16
+[I] addTerm()
+    node=<pyverilog.vparser.ast.Output object at 0x7e4aea9ed898> (<class 'pyverilog.vparser.ast.Output'>)
+    rscope=None (<class 'NoneType'>)
+[I] makeDFTree
+    IntConst: 31 (at 17)
+[I] makeDFTree
+    IntConst: 0 (at 17)
+[ ] setTerm()
+    name=soc.u_ip_b.out_data (<class 'pyverilog.utils.scope.ScopeChain'>)
+    term=soc.u_ip_b.out_data (<class 'pyverilog.dataflow.dataflow.Term'>)
+    setTerm(): lineno=17
+[I] addBind()
+    left=<pyverilog.vparser.ast.Lvalue object at 0x7e4aea9ed668> (<class 'pyverilog.vparser.ast.Lvalue'>)
+    right=<pyverilog.vparser.ast.Rvalue object at 0x7e4aea9ed940> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    bindtype=assign
+    addBind() using Lvalue
+    Lvalue:  (at 19)
+      Identifier: out_data (at 19)
+[I] getDst()
+[ ] getCondlist()
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+    frame=<pyverilog.dataflow.visit.Frame object at 0x7e4aea982240> (<class 'pyverilog.dataflow.visit.Frame'>)
+    cond=None (<class 'NoneType'>)
+[ ] resolveCondlist()
+    condlist=() (<class 'tuple'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[ ] getTree()
+    node=<pyverilog.vparser.ast.Rvalue object at 0x7e4aea9ed940> (<class 'pyverilog.vparser.ast.Rvalue'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+[I] makeDFTree
+    Identifier: normal_in (at 19)
+[ ] resolveBlockingAssign()
+    tree=soc.u_ip_b.normal_in (at:19) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    scope=soc.u_ip_b (<class 'pyverilog.utils.scope.ScopeChain'>)
+    tree=(Terminal soc.u_ip_b.normal_in at:19)
+[ ] reorder()
+    tree=(Terminal soc.u_ip_b.normal_in at:19) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+[ ] setDataflow()
+    dst=((soc.u_ip_b.out_data, None, None, None, None, None),) (<class 'tuple'>)
+    raw_tree=soc.u_ip_b.normal_in (at:19) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    flowlist=() (<class 'tuple'>)
+    lineno=19
+[ ] makeBind()
+    name=soc.u_ip_b.out_data (<class 'pyverilog.utils.scope.ScopeChain'>)
+    msb=None (<class 'NoneType'>)
+    lsb=None (<class 'NoneType'>)
+    ptr=None (<class 'NoneType'>)
+    part_msb=None (<class 'NoneType'>)
+    part_lsb=None (<class 'NoneType'>)
+    raw_tree=soc.u_ip_b.normal_in (at:19) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    condlist=() (<class 'tuple'>)
+    flowlist=() (<class 'tuple'>)
+    num_dst=1 (<class 'int'>)
+    alwaysinfo=None (<class 'NoneType'>)
+    bindtype=assign (<class 'str'>)
+    lineno=19
+[ ] reorder()
+    tree=(Terminal soc.u_ip_b.normal_in at:19) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    makeBind(): lineno=19
+    makeBind(): tree=soc.u_ip_b.normal_in (at:19) (<class 'pyverilog.dataflow.dataflow.DFTerminal'>)
+    ret=(Bind dest:soc.u_ip_b.out_data tree:(Terminal soc.u_ip_b.normal_in at:19))
+[ ] addBind()
+    name=soc.u_ip_b.out_data
+    bind=(Bind dest:soc.u_ip_b.out_data tree:(Terminal soc.u_ip_b.normal_in at:19))
+[ ] preprocess()
+    iv=['iverilog', '-E', '-o', 'preprocess.output']
+[*] examining parameter soc.cpu_wdata: soc.cpu_wdata
+[*] examining parameter soc.trigger_in: soc.trigger_in
+[*] examining parameter soc.ip_b_out: soc.ip_b_out
+[*] examining parameter soc.normal_data: soc.normal_data
+[*] examining parameter soc.secret_data: soc.secret_data
+[*] examining parameter soc.trigger_signal: soc.trigger_signal
+[*] examining parameter soc.u_ip_a.cpu_wdata: soc.u_ip_a.cpu_wdata
+[*] examining parameter soc.u_ip_a.trigger_in: soc.u_ip_a.trigger_in
+[*] examining parameter soc.u_ip_a.normal_out: soc.u_ip_a.normal_out
+[*] examining parameter soc.u_ip_a.secret_out: soc.u_ip_a.secret_out
+[*] examining parameter soc.u_ip_a.trigger_out: soc.u_ip_a.trigger_out
+[*] examining parameter soc.u_ip_b.normal_in: soc.u_ip_b.normal_in
+[*] examining parameter soc.u_ip_b.secret_in: soc.u_ip_b.secret_in
+[*] examining parameter soc.u_ip_b.trigger_in: soc.u_ip_b.trigger_in
+[*] examining parameter soc.u_ip_b.out_data: soc.u_ip_b.out_data
+[ ] finished expanding constants: {}
+[*] parsing bind(1) soc.u_ip_a.cpu_wdata <-- ['(Bind dest:soc.u_ip_a.cpu_wdata tree:(Terminal soc.cpu_wdata at:32))']
+[I] parse_dfterminal(soc.u_ip_a.cpu_wdata, tmp_number=0): (Terminal soc.cpu_wdata at:32) soc.cpu_wdata
+[I] find_signal_in_terminals(): soc.cpu_wdata
+[ ] signal soc.cpu_wdata found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:23) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:23)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:23) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:23)
+[ ] soc.u_ip_a.cpu_wdata <-- <signal_handler soc.u_ip_a.cpu_wdata[32] ASSIGN ['soc.cpu_wdata'] type:DFTerminal alias:soc.cpu_wdata 
+[*] parsing bind(1) soc.u_ip_a.trigger_in <-- ['(Bind dest:soc.u_ip_a.trigger_in tree:(Terminal soc.trigger_in at:33))']
+[I] parse_dfterminal(soc.u_ip_a.trigger_in, tmp_number=0): (Terminal soc.trigger_in at:33) soc.trigger_in
+[I] find_signal_in_terminals(): soc.trigger_in
+[ ] signal soc.trigger_in found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[ ] soc.u_ip_a.trigger_in <-- <signal_handler soc.u_ip_a.trigger_in[1] ASSIGN ['soc.trigger_in'] type:DFTerminal alias:soc.trigger_in 
+[*] parsing bind(1) soc.normal_data <-- ['(Bind dest:soc.normal_data tree:(Terminal soc.u_ip_a.normal_out at:0))']
+[I] parse_dfterminal(soc.normal_data, tmp_number=0): (Terminal soc.u_ip_a.normal_out at:0) soc.u_ip_a.normal_out
+[I] find_signal_in_terminals(): soc.u_ip_a.normal_out
+[ ] signal soc.u_ip_a.normal_out found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:4) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:4)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:4) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:4)
+[ ] soc.normal_data <-- <signal_handler soc.normal_data[32] ASSIGN ['soc.u_ip_a.normal_out'] type:DFTerminal alias:soc.u_ip_a.normal_out 
+[*] parsing bind(1) soc.secret_data <-- ['(Bind dest:soc.secret_data tree:(Terminal soc.u_ip_a.secret_out at:0))']
+[I] parse_dfterminal(soc.secret_data, tmp_number=0): (Terminal soc.u_ip_a.secret_out at:0) soc.u_ip_a.secret_out
+[I] find_signal_in_terminals(): soc.u_ip_a.secret_out
+[ ] signal soc.u_ip_a.secret_out found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:5) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:5)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:5) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:5)
+[ ] soc.secret_data <-- <signal_handler soc.secret_data[32] ASSIGN ['soc.u_ip_a.secret_out'] type:DFTerminal alias:soc.u_ip_a.secret_out 
+[*] parsing bind(1) soc.trigger_signal <-- ['(Bind dest:soc.trigger_signal tree:(Terminal soc.u_ip_a.trigger_out at:0))']
+[I] parse_dfterminal(soc.trigger_signal, tmp_number=0): (Terminal soc.u_ip_a.trigger_out at:0) soc.u_ip_a.trigger_out
+[I] find_signal_in_terminals(): soc.u_ip_a.trigger_out
+[ ] signal soc.u_ip_a.trigger_out found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[ ] soc.trigger_signal <-- <signal_handler soc.trigger_signal[1] ASSIGN ['soc.u_ip_a.trigger_out'] type:DFTerminal alias:soc.u_ip_a.trigger_out 
+[*] parsing bind(1) soc.u_ip_a.normal_out <-- ['(Bind dest:soc.u_ip_a.normal_out tree:(Terminal soc.u_ip_a.cpu_wdata at:8))']
+[I] parse_dfterminal(soc.u_ip_a.normal_out, tmp_number=0): (Terminal soc.u_ip_a.cpu_wdata at:8) soc.u_ip_a.cpu_wdata
+[I] find_signal_in_terminals(): soc.u_ip_a.cpu_wdata
+[ ] signal soc.u_ip_a.cpu_wdata found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:2)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:2)
+[ ] soc.u_ip_a.normal_out <-- <signal_handler soc.u_ip_a.normal_out[32] ASSIGN ['soc.u_ip_a.cpu_wdata'] type:DFTerminal alias:soc.u_ip_a.cpu_wdata 
+[*] parsing bind(1) soc.u_ip_a.secret_out <-- ["(Bind dest:soc.u_ip_a.secret_out tree:(Operator Xor Next:(Terminal soc.u_ip_a.cpu_wdata at:9),(IntConst 32'h13579bdf at:9) at:9))"]
+[I] parse_dfoperator(soc.u_ip_a.secret_out, tmp_number=0): (Operator Xor Next:(Terminal soc.u_ip_a.cpu_wdata at:9),(IntConst 32'h13579bdf at:9) at:9)
+[I] parse_dfterminal(oper_0, tmp_number=2): (Terminal soc.u_ip_a.cpu_wdata at:9) soc.u_ip_a.cpu_wdata
+[I] find_signal_in_terminals(): soc.u_ip_a.cpu_wdata
+[ ] signal soc.u_ip_a.cpu_wdata found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:2)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:2) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:2)
+[I] find_signal_in_terminals(): soc.u_ip_a.secret_out
+[ ] signal soc.u_ip_a.secret_out found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:5) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:5)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:5) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:5)
+[ ] oper_0 <-- <signal_handler oper_0[32] ASSIGN ['soc.u_ip_a.cpu_wdata'] type:DFTerminal alias:soc.u_ip_a.cpu_wdata 
+[ ] oper_1 <-- <signal_handler oper_1[32] ASSIGN_CONST None type:DFIntConst alias:32'h13579bdf 
+[ ] soc.u_ip_a.secret_out <-- <signal_handler soc.u_ip_a.secret_out[32] XOR ['oper_0', 'oper_1'] type:DFOperator alias:None 
+[*] parsing bind(1) soc.u_ip_a.trigger_out <-- ['(Bind dest:soc.u_ip_a.trigger_out tree:(Terminal soc.u_ip_a.trigger_in at:10))']
+[I] parse_dfterminal(soc.u_ip_a.trigger_out, tmp_number=2): (Terminal soc.u_ip_a.trigger_in at:10) soc.u_ip_a.trigger_in
+[I] find_signal_in_terminals(): soc.u_ip_a.trigger_in
+[ ] signal soc.u_ip_a.trigger_in found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[ ] soc.u_ip_a.trigger_out <-- <signal_handler soc.u_ip_a.trigger_out[1] ASSIGN ['soc.u_ip_a.trigger_in'] type:DFTerminal alias:soc.u_ip_a.trigger_in 
+[*] parsing bind(1) soc.u_ip_b.normal_in <-- ['(Bind dest:soc.u_ip_b.normal_in tree:(Terminal soc.normal_data at:40))']
+[I] parse_dfterminal(soc.u_ip_b.normal_in, tmp_number=2): (Terminal soc.normal_data at:40) soc.normal_data
+[I] find_signal_in_terminals(): soc.normal_data
+[ ] signal soc.normal_data found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:27) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:27)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:27) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:27)
+[ ] soc.u_ip_b.normal_in <-- <signal_handler soc.u_ip_b.normal_in[32] ASSIGN ['soc.normal_data'] type:DFTerminal alias:soc.normal_data 
+[*] parsing bind(1) soc.u_ip_b.secret_in <-- ['(Bind dest:soc.u_ip_b.secret_in tree:(Terminal soc.secret_data at:41))']
+[I] parse_dfterminal(soc.u_ip_b.secret_in, tmp_number=2): (Terminal soc.secret_data at:41) soc.secret_data
+[I] find_signal_in_terminals(): soc.secret_data
+[ ] signal soc.secret_data found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:28) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:28)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:28) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:28)
+[ ] soc.u_ip_b.secret_in <-- <signal_handler soc.u_ip_b.secret_in[32] ASSIGN ['soc.secret_data'] type:DFTerminal alias:soc.secret_data 
+[*] parsing bind(1) soc.u_ip_b.trigger_in <-- ['(Bind dest:soc.u_ip_b.trigger_in tree:(Terminal soc.trigger_signal at:42))']
+[I] parse_dfterminal(soc.u_ip_b.trigger_in, tmp_number=2): (Terminal soc.trigger_signal at:42) soc.trigger_signal
+[I] find_signal_in_terminals(): soc.trigger_signal
+[ ] signal soc.trigger_signal found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:0) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:0)
+[ ] soc.u_ip_b.trigger_in <-- <signal_handler soc.u_ip_b.trigger_in[1] ASSIGN ['soc.trigger_signal'] type:DFTerminal alias:soc.trigger_signal 
+[*] parsing bind(1) soc.ip_b_out <-- ['(Bind dest:soc.ip_b_out tree:(Terminal soc.u_ip_b.out_data at:0))']
+[I] parse_dfterminal(soc.ip_b_out, tmp_number=2): (Terminal soc.u_ip_b.out_data at:0) soc.u_ip_b.out_data
+[I] find_signal_in_terminals(): soc.u_ip_b.out_data
+[ ] signal soc.u_ip_b.out_data found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:17)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:17) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:17)
+[ ] soc.ip_b_out <-- <signal_handler soc.ip_b_out[32] ASSIGN ['soc.u_ip_b.out_data'] type:DFTerminal alias:soc.u_ip_b.out_data 
+[*] parsing bind(1) soc.u_ip_b.out_data <-- ['(Bind dest:soc.u_ip_b.out_data tree:(Terminal soc.u_ip_b.normal_in at:19))']
+[I] parse_dfterminal(soc.u_ip_b.out_data, tmp_number=2): (Terminal soc.u_ip_b.normal_in at:19) soc.u_ip_b.normal_in
+[I] find_signal_in_terminals(): soc.u_ip_b.normal_in
+[ ] signal soc.u_ip_b.normal_in found
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 31 at:14) {}
+[ ] parse_dfintconst_value() (IntConst 31 at:14)
+[I] parse_value() (<class 'pyverilog.dataflow.dataflow.DFIntConst'>) (IntConst 0 at:14) {}
+[ ] parse_dfintconst_value() (IntConst 0 at:14)
+[ ] soc.u_ip_b.out_data <-- <signal_handler soc.u_ip_b.out_data[32] ASSIGN ['soc.u_ip_b.normal_in'] type:DFTerminal alias:soc.u_ip_b.normal_in 
+[I] propagating taint from soc.u_ip_a.trigger_out...
+[ ] no path found from soc.u_ip_a.trigger_out to targets

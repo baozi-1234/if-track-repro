@@ -1,0 +1,8 @@
+public_picorv32_soc/runs/
+public_picorv32_soc/.git-original/
+public_picorv32_soc/picoRV32/obj_dir/
+iftracker_vm_kit/soc_*/
+iftracker_vm_kit/parser.out
+iftracker_vm_kit/parsetab.py
+iftracker_vm_kit/preprocess.output
+*.vvp
